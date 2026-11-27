@@ -1,0 +1,191 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPORTIX | Contacto</title>
+  <link rel="stylesheet" type="text/css" href="stylescontacto.css" />
+</head>
+<body>
+
+  <!-- 1. ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+  <div id="header">
+    <div class="logo">
+      <a href="index.html">
+        <img src="imágenes/CPLempresa/logotipo.png" alt="Logo SPORTIX" />
+      </a>
+    </div>
+
+    <ul class="nav-menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="lonuevo.html">Lo nuevo</a></li>
+      <li class="dropdown">
+        <a href="categorias.html">Categorías ▾</a>
+        <ul class="submenu">
+          <li><a href="tienda.html#ropa">Ropa</a></li>
+          <li><a href="tienda.html#calzado">Calzado</a></li>
+          <li><a href="tienda.html#accesorio">Accesorio</a></li>
+          <li><a href="tienda.html#equipos">Equipos</a></li>
+        </ul>
+      </li>
+      <li><a href="contacto.html" class="activo-verde">Contactos</a></li>
+    </ul>
+
+    <div class="header-iconos">
+      <a href="#modal-buscar" title="Buscar">🔍</a>
+      <a href="lonuevo.html" title="Favoritos">❤️</a>
+      <a href="#modal-cuenta" title="Mi Cuenta">👤</a>
+      <a href="carrito.html" title="Mi Carrito">🛒</a>
+    </div>
+  </div>
+
+  <!-- 2. SECCIÓN PRINCIPAL DE CONTACTO -->
+  <div class="contenedor-contacto">
+    <div class="contacto-encabezado">
+      <span class="subtitulo-verde">Atención al cliente</span>
+      <h1>Contáctanos</h1>
+      <p>¿Tienes alguna consulta sobre tallas, disponibilidad o pedidos? Escríbenos y nuestro equipo de SPORTIX te responderá a la brevedad.</p>
+    </div>
+
+    <div class="contacto-grid">
+      
+      <!-- COLUMNA IZQUIERDA: INFORMACIÓN DE LA TIENDA -->
+      <div class="contacto-info-caja">
+        <h2>Información de SPORTIX</h2>
+        <p class="info-desc">Visítanos en nuestra tienda física o comunícate a través de nuestros canales oficiales.</p>
+
+        <div class="info-item">
+          <span class="info-icono">📍</span>
+          <div>
+            <strong>Ubicación</strong>
+            <p>Penonomé, Provincia de Coclé, Panamá</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icono">📞</span>
+          <div>
+            <strong>Teléfono y WhatsApp</strong>
+            <p>+507 6000-0000</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icono">✉</span>
+          <div>
+            <strong>Correo Electrónico</strong>
+            <p>atencion@sportixpanama.com</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icono">🕑</span>
+          <div>
+            <strong>Horario de Atención</strong>
+            <p>Lunes a Sábado: 8:00 a.m. - 7:00 p.m.</p>
+            <p>Domingos: 9:00 a.m. - 3:00 p.m.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- COLUMNA DERECHA: FORMULARIO CONECTADO A WEB3FORMS -->
+      <div class="contacto-form-caja">
+        <h2>Envíanos un mensaje</h2>
+        
+        <form action="https://api.web3forms.com/submit" method="post" class="formulario-sportix">
+          
+          <!-- Clave de acceso obligatoria de Web3Forms -->
+          <input type="hidden" name="access_key" value="7d132def-4d7b-4c9c-bcd8-86e1eb3df784" />
+          
+          <!-- Personalización del correo recibido -->
+          <input type="hidden" name="subject" value="Nueva consulta desde la web SPORTIX" />
+          <input type="hidden" name="from_name" value="Tienda Deportiva SPORTIX" />
+
+          <div class="campo-grupo">
+            <label for="nombre">Nombre completo *</label>
+            <input type="text" id="nombre" name="name" placeholder="Ej. Marcos Antonio Quiroz Herrera" required="required" />
+          </div>
+
+          <div class="campo-doble">
+            <div class="campo-grupo">
+              <label for="correo">Correo electrónico *</label>
+              <input type="email" id="correo" name="email" placeholder="ejemplo@correo.com" required="required" />
+            </div>
+
+            <div class="campo-grupo">
+              <label for="telefono">Teléfono / WhatsApp *</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="6000-0000" required="required" />
+            </div>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="categoria">Motivo o categoría de consulta *</label>
+            <select id="categoria" name="categoria" required="required">
+              <option value="">-- Seleccione una opción --</option>
+              <option value="Ropa Deportiva">Consulta sobre Ropa Deportiva</option>
+              <option value="Calzado y Tallas">Consulta sobre Calzado / Tallas</option>
+              <option value="Accesorios">Consulta sobre Accesorios</option>
+              <option value="Equipos Deportivos">Consulta sobre Equipos Deportivos</option>
+              <option value="Pedidos y Envios">Estado de mi pedido / Envíos</option>
+            </select>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="mensaje">Mensaje o detalle del producto *</label>
+            <textarea id="mensaje" name="message" rows="5" placeholder="Escribe aquí tu consulta, modelo o talla que buscas..." required="required"></textarea>
+          </div>
+
+          <div class="campo-check">
+            <input type="checkbox" id="terminos" name="terminos" required="required" />
+            <label for="terminos">Acepto ser contactado por el equipo de SPORTIX respecto a mi consulta.</label>
+          </div>
+
+          <button type="submit" class="btn-enviar-form">Enviar consulta</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- VENTANA EMERGENTE: BUSCADOR -->
+  <div id="modal-buscar" class="modal-fondo">
+    <div class="modal-caja">
+      <a href="#" class="cerrar-modal" title="Cerrar">×</a>
+      <h2>Buscar en SPORTIX</h2>
+      <p>Encuentra ropa, calzado, accesorios o equipos deportivos.</p>
+      <form action="tienda.html" method="get" class="modal-form">
+        <input type="text" name="buscar" placeholder="Ej. Zapatillas, balón, chaqueta..." required="required" />
+        <button type="submit" class="btn-enviar-form">Buscar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- VENTANA EMERGENTE: MI CUENTA -->
+  <div id="modal-cuenta" class="modal-fondo">
+    <div class="modal-caja">
+      <a href="#" class="cerrar-modal" title="Cerrar">×</a>
+      <h2>Iniciar Sesión</h2>
+      <p>Accede a tu cuenta de cliente SPORTIX.</p>
+      <form action="index.html" method="get" class="modal-form">
+        <input type="email" name="usuario" placeholder="Correo electrónico" required="required" />
+        <input type="password" name="clave" placeholder="Contraseña" required="required" />
+        <button type="submit" class="btn-enviar-form">Ingresar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 3. BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/50761644560?text=Hola%20SPORTIX,%20tengo%20una%20consulta%20desde%20la%20p%C3%A1gina%20de%20contacto"
+     class="btn-whatsapp" target="_blank" title="Consultar por WhatsApp">
+    WhatsApp
+  </a>
+
+  <!-- 4. PIE DE PÁGINA -->
+  <div id="footer">
+    <p>© 2026 SPORTIX - Athletic Performance & Gear | Todos los derechos reservados</p>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPORTIX | Categorías Deportivas</title>
+  <link rel="stylesheet" type="text/css" href="stylescategorias.css" />
+</head>
+<body>
+
+  <!-- 1. ENCABEZADO SUPERIOR -->
+  <div id="header">
+    <div class="logo">
+      <a href="index.html">
+        <img src="imágenes/CPLempresa/logotipo.png" alt="Logo SPORTIX" />
+      </a>
+    </div>
+
+    <ul class="nav-menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="lonuevo.html">Lo nuevo</a></li>
+      <li><a href="contacto.html" class="activo-verde">Contactos</a></li>
+      <li class="dropdown">
+        <a href="categorias.html" class="activo-verde">Categorías ▾</a>
+        <ul class="submenu">
+          <li><a href="tienda.html#ropa">Ropa</a></li>
+          <li><a href="tienda.html#calzado">Calzado</a></li>
+          <li><a href="tienda.html#accesorio">Accesorio</a></li>
+          <li><a href="tienda.html#equipos">Equipos</a></li>
+        </ul>
+      </li>
+      <li><a href="contacto.html">Contactos</a></li>
+    </ul>
+
+    <div class="header-iconos">
+      <a href="#modal-buscar" title="Buscar productos">🔍</a>
+      <a href="lo-nuevo.html" title="Favoritos y Lo Nuevo">❤️</a>
+      <a href="#modal-cuenta" title="Mi Cuenta">👤</a>
+      <a href="carrito.html" title="Mi Carrito">🛒</a>
+    </div>
+  </div>
+
+  <!-- VENTANA EMERGENTE: BUSCADOR -->
+  <div id="modal-buscar" class="modal-fondo">
+    <div class="modal-caja">
+      <a href="#" class="cerrar-modal" title="Cerrar">×</a>
+      <h2>Buscar en SPORTIX</h2>
+      <p>Encuentra ropa, calzado, accesorios o equipos deportivos.</p>
+      <form action="tienda.html" method="get" class="modal-form">
+        <input type="text" name="buscar" placeholder="Ej. Zapatillas, balón, chaqueta..." required="required" />
+        <button type="submit" class="btn-enviar-form">Buscar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- VENTANA EMERGENTE: MI CUENTA -->
+  <div id="modal-cuenta" class="modal-fondo">
+    <div class="modal-caja">
+      <a href="#" class="cerrar-modal" title="Cerrar">×</a>
+      <h2>Iniciar Sesión</h2>
+      <p>Accede a tu cuenta de cliente SPORTIX.</p>
+      <form action="index.html" method="get" class="modal-form">
+        <input type="email" name="usuario" placeholder="Correo electrónico" required="required" />
+        <input type="password" name="clave" placeholder="Contraseña" required="required" />
+        <button type="submit" class="btn-enviar-form">Ingresar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 2. CONTENIDO PRINCIPAL DE CATEGORÍAS -->
+  <div class="contenedor-categorias-page">
+    <div class="catalogo-header">
+      <span class="subtitulo-verde">Departamentos SPORTIX</span>
+      <h1>Nuestras Categorías</h1>
+      <p>Encuentra el equipamiento ideal según tu disciplina deportiva y estilo de entrenamiento.</p>
+    </div>
+
+    <div class="grid-departamentos">
+
+      <!-- TARJETA 1: ROPA -->
+      <div class="depto-card">
+        <div class="depto-img-box">
+          <span class="badge-new">Colección 2026</span>
+          <img src="imágenes/CPcategorias/Ropadeportiva.jpg" alt="Categoría Ropa Deportiva" />
+        </div>
+        <div class="depto-info">
+          <h2>Ropa Deportiva</h2>
+          <p>Camisetas técnicas Dry-Fit, chaquetas cortavientos, shorts de running y conjuntos completos para hombre y mujer.</p>
+          <ul class="depto-lista">
+            <li>Control de humedad y secado rápido</li>
+            <li>Tallas desde XS hasta XL</li>
+          </ul>
+          <a href="tienda.html#ropa" class="btn btn-verde">Explorar Ropa →</a>
+        </div>
+      </div>
+
+      <!-- TARJETA 2: CALZADO -->
+      <div class="depto-card">
+        <div class="depto-img-box">
+          <span class="badge-new">Alto Rendimiento</span>
+          <img src="imágenes/CPcategorias/Zapatilladeportiva1.jpg" alt="Categoría Calzado Deportivo"/>
+        </div>
+        <div class="depto-info">
+          <h2>Calzado Deportivo</h2>
+          <p>Zapatillas para running, entrenamiento funcional en gimnasio y botines especializados para césped sintético o natural.</p>
+          <ul class="depto-lista">
+            <li>Suelas con amortiguación y agarre</li>
+            <li>Numeración del 36 al 43</li>
+          </ul>
+          <a href="tienda.html#calzado" class="btn btn-azul">Explorar Calzado →</a>
+        </div>
+      </div>
+
+      <!-- TARJETA 3: ACCESORIOS -->
+      <div class="depto-card">
+        <div class="depto-img-box">
+          <span class="badge-new">Complementos</span>
+          <img src="imágenes/CPcategorias/Termo.jpg" alt="Categoría Accesorios Deportivos" />
+        </div>
+        <div class="depto-info">
+          <h2>Accesorios</h2>
+          <p>Maletines deportivos impermeables, termos térmicos de acero, relojes inteligentes y audífonos resistentes al sudor.</p>
+          <ul class="depto-lista">
+            <li>Hidratación y tecnología deportiva</li>
+            <li>Diseño resistente para uso diario</li>
+          </ul>
+          <a href="tienda.html#accesorio" class="btn btn-verde">Explorar Accesorios →</a>
+        </div>
+      </div>
+
+      <!-- TARJETA 4: EQUIPOS -->
+      <div class="depto-card">
+        <div class="depto-img-box">
+          <span class="badge-new">Entrenamiento</span>
+          <img src="imágenes/CPcategorias/Equipodeportivo.jpg" alt="Categoría Equipos Deportivos" />
+        </div>
+        <div class="depto-info">
+          <h2>Equipos Deportivos</h2>
+          <p>Balones oficiales de fútbol y voleibol, mancuernas de caucho y artículos esenciales para tus sesiones físicas.</p>
+          <ul class="depto-lista">
+            <li>Medidas reglamentarias oficiales</li>
+            <li>Materiales de alta durabilidad</li>
+          </ul>
+          <a href="tienda.html#equipos" class="btn btn-azul">Explorar Equipos →</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 3. SECCIÓN INFERIOR: COMPRA POR DISCIPLINA -->
+    <div class="disciplinas-seccion">
+      <h2 class="titulo-categoria">Compra por Disciplina Deportiva</h2>
+      <div class="grid-disciplinas">
+        <a href="tienda.html#calzado" class="disciplina-pill">Fútbol</a>
+        <a href="tienda.html#ropa" class="disciplina-pill">Running & Atletismo</a>
+        <a href="tienda.html#equipos" class="disciplina-pill">Gimnasio & Fitness</a>
+        <a href="tienda.html#equipos" class="disciplina-pill">Voleibol</a>
+        <a href="tienda.html#accesorio" class="disciplina-pill">Ciclismo</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/50761644560?text=Hola%20SPORTIX,%20busco%20art%C3%ADculos%20de%20una%20categor%C3%ADa%20deportiva"
+     class="btn-whatsapp" target="_blank" title="Consultar por WhatsApp">
+    WhatsApp
+  </a>
+
+  <!-- 5. PIE DE PÁGINA -->
+  <div id="footer">
+    <p>© 2026 SPORTIX - Athletic Performance & Gear | Todos los derechos reservados</p>
+  </div>
+
+</body>
+</html>

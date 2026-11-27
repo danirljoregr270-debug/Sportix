@@ -1,0 +1,468 @@
+/* ==========================================================================
+   ESTILOS PÁGINA "LO NUEVO" (REPLICA EXACTA DEL MOCKUP)
+   ========================================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+/* ENCABEZADO */
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 6%;
+  background-color: #ffffff;
+}
+
+.logo img {
+  height: 55px;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: bold;
+  font-size: 15px;
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+.nav-menu li a:hover {
+  color: #119852;
+}
+
+/* Subrayado verde debajo de "Lo nuevo" igual al boceto */
+.nav-menu li a.activo-verde {
+  border-bottom: 3px solid #119852;
+}
+
+.header-iconos {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 20px;
+}
+
+.header-iconos a {
+  text-decoration: none;
+  color: #1a1a1a;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.header-iconos a:hover {
+  color: #119852;
+  transform: scale(1.15);
+}
+
+/* VENTANAS EMERGENTES CON PURO CSS (:target) */
+.modal-fondo {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-fondo:target {
+  display: flex;
+}
+
+.modal-caja {
+  position: relative;
+  background-color: #ffffff;
+  width: 90%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.modal-caja h2 {
+  color: #083366;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.modal-caja p {
+  color: #555555;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.cerrar-modal {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+  color: #888888;
+}
+
+.cerrar-modal:hover {
+  color: #1a1a1a;
+}
+
+.modal-form input {
+  width: 100%;
+  padding: 11px 14px;
+  margin-bottom: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.btn-enviar-form {
+  width: 100%;
+  background-color: #119852;
+  color: #ffffff;
+  border: none;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-enviar-form:hover {
+  background-color: #086737;
+}
+
+/* CONTENEDOR Y CUADRÍCULA 4x4 */
+.contenedor-catalogo {
+  width: 88%;
+  max-width: 1180px;
+  margin: 20px auto 60px auto;
+}
+
+.grid-4-columnas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+/* TARJETA DE PRODUCTO GRIS CON SOMBRA SUAVE */
+.tarjeta-prod {
+  background-color: #ececec;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.14);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta-prod:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.20);
+}
+
+.tarjeta-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.corazon {
+  font-size: 18px;
+  color: #333333;
+  cursor: pointer;
+}
+
+.etiqueta-new {
+  background-color: #2f6b55;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 12px;
+  border-radius: 12px;
+}
+
+/* CONTENEDOR DE IMAGEN CON EFECTO ZOOM */
+.tarjeta-imagen {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px 0;
+  overflow: hidden;
+}
+
+.tarjeta-imagen img {
+  max-width: 135px;
+  max-height: 135px;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.tarjeta-prod:hover .tarjeta-imagen img {
+  transform: scale(1.12);
+}
+
+/* CALIFICACIÓN CON ESTRELLAS */
+.tarjeta-rating {
+  text-align: center;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.estrellas {
+  color: #f5b921;
+}
+
+.estrellas-vacias {
+  color: #888888;
+}
+
+.votos {
+  color: #119852;
+  font-weight: bold;
+  margin-left: 4px;
+}
+
+/* BOTÓN COMPRAR + CARRITO CIRCULAR */
+.tarjeta-acciones {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-comprar-negro {
+  background-color: #0d0d0d;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 8px 26px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-comprar-negro:hover {
+  background-color: #119852;
+}
+
+.btn-carrito-circulo {
+  background-color: #0d0d0d;
+  color: #ffffff;
+  text-decoration: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-carrito-circulo:hover {
+  background-color: #119852;
+}
+
+/* BANNERS INFERIORES DOBLES (Nike AIR 2026 y Conjunto Nike) */
+.banners-inferiores {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-top: 40px;
+}
+
+.banner-especial {
+  position: relative;
+  border-radius: 16px;
+  padding: 22px;
+  min-height: 175px;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Fondo naranja/oscuro del banner izquierdo */
+.banner-nike-air {
+  background: linear-gradient(135deg, #f39c12 0%, #d35400 65%, #1a1a1a 100%);
+  color: #ffffff;
+}
+
+/* Fondo degradado cálido/rojizo del banner derecho */
+.banner-conjunto-nike {
+  background: linear-gradient(135deg, #f7dc6f 0%, #e67e22 50%, #c0392b 100%);
+  color: #ffffff;
+}
+
+.badge-amarillo {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  background-color: #f1c40f;
+  color: #1a1a1a;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 2px 10px;
+  border-radius: 10px;
+}
+
+.badge-rojo {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  background-color: #e74c3c;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 2px 10px;
+  border-radius: 10px;
+}
+
+.corazon-blanco {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  color: #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.banner-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 15px;
+}
+
+.banner-prod-img {
+  width: 48%;
+  max-height: 130px;
+  object-fit: contain;
+}
+
+.banner-texto-derecha {
+  width: 52%;
+  text-align: center;
+}
+
+.banner-texto-derecha h2 {
+  font-size: 22px;
+  font-weight: bold;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+  margin-bottom: 6px;
+}
+
+.banner-rating {
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.votos-claros {
+  color: #ffffff;
+  margin-left: 4px;
+}
+
+.btn-comprar-blanco {
+  background-color: #ffffff;
+  color: #1a1a1a;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 8px 26px;
+  border-radius: 6px;
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.btn-comprar-blanco:hover {
+  transform: scale(1.05);
+}
+
+.btn-carrito-blanco-esquina {
+  position: absolute;
+  bottom: 12px;
+  right: 14px;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  text-decoration: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+/* BOTÓN FLOTANTE DE WHATSAPP */
+.btn-whatsapp {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  background-color: #25d366;
+  color: #ffffff;
+  padding: 12px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+}
+
+/* PIE DE PÁGINA */
+#footer {
+  background-color: #083366;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* RESPONSIVE PARA TABLETS Y CELULARES */
+@media screen and (max-width: 960px) {
+  .grid-4-columnas {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .banners-inferiores {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 580px) {
+  #header {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+  .grid-4-columnas {
+    grid-template-columns: 1fr;
+  }
+}

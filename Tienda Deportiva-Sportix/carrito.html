@@ -1,0 +1,168 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPORTIX | Mi Carrito de Compras</title>
+  <link rel="stylesheet" type="text/css" href="stylescarrito.css" />
+</head>
+<body>
+
+  <!-- 1. ENCABEZADO -->
+  <div id="header">
+    <div class="logo">
+      <a href="index.html">
+        <img src="imágenes/CPLempresa/logotipo.png" alt="Logo SPORTIX" />
+      </a>
+    </div>
+
+    <ul class="nav-menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="lonuevo.html">Lo nuevo</a></li>
+      <li class="dropdown">
+        <a href="categorias.html">Categorías ▾</a>
+        <ul class="submenu">
+          <li><a href="tienda.html#ropa">Ropa</a></li>
+          <li><a href="tienda.html#calzado">Calzado</a></li>
+          <li><a href="tienda.html#accesorio">Accesorio</a></li>
+          <li><a href="tienda.html#equipos">Equipos</a></li>
+        </ul>
+      </li>
+      <li><a href="contacto.html">Contactos</a></li>
+    </ul>
+
+    <div class="header-iconos">
+      <a href="#modal-buscar" title="Buscar">🔍︎</a>
+      <a href="lonuevo.html" title="Favoritos">❤️</a>
+      <a href="#modal-cuenta" title="Mi Cuenta">👤</a>
+      <a href="carrito.html" title="Mi Carrito" style="text-decoration:none; color:#119852;">🛒</a>
+    </div>
+  </div>
+
+  <!-- VENTANA EMERGENTE: BUSCADOR -->
+  <div id="modal-buscar" class="modal-fondo">
+    <div class="modal-caja">
+      <a href="#" class="cerrar-modal" title="Cerrar">×</a>
+      <h2>Buscar en SPORTIX</h2>
+      <p>Encuentra ropa, calzado, accesorios o equipos deportivos.</p>
+      <form action="tienda.html" method="get" class="modal-form">
+        <input type="text" name="buscar" placeholder="Ej. Zapatillas, balón, chaqueta..." required="required" />
+        <button type="submit" class="btn-enviar-form">Buscar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- VENTANA EMERGENTE: MI CUENTA -->
+  <div id="modal-cuenta" class="modal-fondo">
+    <div class="modal-caja">
+      <a href="#" class="cerrar-modal" title="Cerrar">×</a>
+      <h2>Iniciar Sesión</h2>
+      <p>Accede a tu cuenta de cliente SPORTIX.</p>
+      <form action="index.html" method="get" class="modal-form">
+        <input type="email" name="usuario" placeholder="Correo electrónico" required="required" />
+        <input type="password" name="clave" placeholder="Contraseña" required="required" />
+        <button type="submit" class="btn-enviar-form">Ingresar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 2. CONTENIDO DEL CARRITO DE COMPRAS -->
+  <div class="contenedor-carrito">
+    <div class="carrito-encabezado">
+      <span class="subtitulo-verde">Resumen de Selección</span>
+      <h1>Tu Carrito de Compras</h1>
+      <p>Revisa los artículos deportivos seleccionados antes de confirmar tu pedido.</p>
+    </div>
+
+    <div class="carrito-grid">
+      
+      <!-- COLUMNA IZQUIERDA: TABLA XHTML DE PRODUCTOS -->
+      <div class="carrito-tabla-caja">
+        <table class="tabla-carrito" summary="Lista de productos agregados al carrito">
+          <thead>
+            <tr>
+              <th>Producto</th>
+              <th>Talla</th>
+              <th>Precio</th>
+              <th>Cant.</th>
+              <th>Subtotal</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="celda-prod">
+                <img src="imágenes/CPtienda/CRopa/Chaquetadidas.png" alt="Chaqueta Adidas Pro" />
+                <div>
+                  <strong>Chaqueta Adidas Pro</strong>
+                  <span>Categoría: Ropa</span>
+                </div>
+              </td>
+              <td>M</td>
+              <td>B/. 45.00</td>
+              <td>1</td>
+              <td class="texto-verde"><strong>B/. 45.00</strong></td>
+            </tr>
+            <tr>
+              <td class="celda-prod">
+                <img src="imágenes/CPtienda/CCalzado/Zapatillagris.png" alt="Zapatillas CloudRun Gris" />
+                <div>
+                  <strong>Zapatillas CloudRun Gris</strong>
+                  <span>Categoría: Calzado</span>
+                </div>
+              </td>
+              <td>41</td>
+              <td>B/. 59.99</td>
+              <td>1</td>
+              <td class="texto-verde"><strong>B/. 59.99</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="carrito-volver">
+          <a href="tienda.html" class="btn-filtro">← Seguir explorando la tienda</a>
+        </div>
+      </div>
+
+      <!-- COLUMNA DERECHA: RESUMEN DE PAGO -->
+      <div class="carrito-resumen-caja">
+        <h2>Resumen del Pedido</h2>
+        
+        <div class="resumen-linea">
+          <span>Subtotal (2 artículos):</span>
+          <span>B/. 104.99</span>
+        </div>
+        <div class="resumen-linea">
+          <span>Envío (Panamá):</span>
+          <span class="texto-verde"><strong>Gratis</strong></span>
+        </div>
+        <div class="resumen-total">
+          <span>Total a pagar:</span>
+          <span>B/. 104.99</span>
+        </div>
+
+        <p class="nota-carrito">Al confirmar, se abrirá nuestro chat oficial para coordinar la entrega y el método de pago.</p>
+
+        <a href="https://wa.me/50761644560?text=Hola%20SPORTIX,%20quiero%20confirmar%20mi%20pedido:%201x%20Chaqueta%20Cortavientos%20Pro%20(Talla%20M)%20y%201x%20Zapatillas%20CloudRun%20Gris%20(Talla%2041).%20Total:%20B/.%20104.99"
+           class="btn-enviar-form" style="display:block; text-align:center; text-decoration:none;" target="_blank">
+          Confirmar pedido por WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 3. BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/50761644560?text=Hola%20SPORTIX,%20necesito%20ayuda%20con%20mi%20carrito"
+     class="btn-whatsapp" target="_blank" title="Consultar por WhatsApp">
+    WhatsApp
+  </a>
+
+  <!-- 4. PIE DE PÁGINA -->
+  <div id="footer">
+    <p>© 2026 SPORTIX - Athletic Performance & Gear | Todos los derechos reservados</p>
+  </div>
+
+</body>
+</html>

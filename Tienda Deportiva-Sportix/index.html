@@ -1,0 +1,422 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPORTIX | Inicio - Athletic Performance &amp; Gear</title>
+  <link rel="stylesheet" type="text/css" href="stylesinicio.css" />
+</head>
+<body>
+
+  <!-- 1. ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+  <div id="header">
+    <div class="logo">
+      <a href="index.html">
+        <img src="imágenes/CPLempresa/logotipo.png" alt="Logo SPORTIX" />
+      </a>
+    </div>
+
+    <ul class="nav-menu">
+      <li><a href="index.html" class="activo-verde">Inicio</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="lonuevo.html">Lo nuevo</a></li>
+      <li class="dropdown">
+        <a href="categorias.html">Categorías &#9662;</a>
+        <ul class="submenu">
+          <li><a href="tienda.html#ropa">Ropa</a></li>
+          <li><a href="tienda.html#calzado">Calzado</a></li>
+          <li><a href="tienda.html#accesorio">Accesorio</a></li>
+          <li><a href="tienda.html#equipos">Equipos</a></li>
+        </ul>
+      </li>
+      <li><a href="contacto.html">Contactos</a></li>
+    </ul>
+
+    <div class="header-iconos">
+      <a href="#modal-buscar" title="Buscar">&#128269;</a>
+      <a href="lonuevo.html" title="Favoritos">&#10084;&#65039;</a>
+      <a href="#modal-cuenta" title="Mi Cuenta">&#128100;</a>
+      <a href="carrito.html" title="Carrito">&#128722;</a>
+    </div>
+  </div>
+
+  <!-- VENTANA EMERGENTE: BUSCADOR -->
+  <div id="modal-buscar" class="modal-fondo">
+    <div class="modal-caja">
+      <a href="#" class="cerrar-modal" title="Cerrar">&times;</a>
+      <h2>Buscar en SPORTIX</h2>
+      <p>Encuentra ropa, calzado, accesorios o equipos deportivos.</p>
+      <form action="tienda.html" method="get" class="modal-form">
+        <input type="text" name="buscar" placeholder="Ej. Zapatillas, balón, chaqueta..." required="required" />
+        <button type="submit" class="btn-enviar-form">Buscar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- VENTANA EMERGENTE: MI CUENTA -->
+  <div id="modal-cuenta" class="modal-fondo">
+    <div class="modal-caja">
+      <a href="#" class="cerrar-modal" title="Cerrar">&times;</a>
+      <h2>Iniciar Sesión</h2>
+      <p>Accede a tu cuenta de cliente SPORTIX.</p>
+      <form action="index.html" method="get" class="modal-form">
+        <input type="email" name="usuario" placeholder="Correo electrónico" required="required" />
+        <input type="password" name="clave" placeholder="Contraseña" required="required" />
+        <button type="submit" class="btn-enviar-form">Ingresar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 2. HERO PRINCIPAL CON TARJETAS FLOTANTES -->
+  <div id="hero">
+    <div class="hero-info">
+      <span class="subtitulo-verde">Todo lo nuevo</span>
+      <h1 class="titulo-animado">Calidad y estilo para cada movimiento</h1>
+      <p class="hero-desc">Todo lo que necesitas para vivir el deporte.</p>
+
+      <div class="hero-botones">
+        <a href="tienda.html" class="btn btn-verde">Ingresa a nuestra tienda &#8627;</a>
+        <a href="lonuevo.html" class="btn btn-azul">Explorar colección</a>
+      </div>
+
+      <!-- Avatares alado de mas de 100 en el mundo -->
+      <div class="hero-prueba-social">
+        <div class="avatares-grupo">
+          <img src="imágenes/CPinicio/Avatares/avatar1.png" alt="Persona 1" />
+          <img src="imágenes/CPinicio/Avatares/Avatar2.png" alt="Persona 2" />
+          <img src="imágenes/CPinicio/Avatares/Avatar3.png" alt="Persona 3" />
+          <img src="imágenes/CPinicio/Avatares/Avatar4.png" alt="Persona 4" />
+        </div>
+        <span class="texto-resenas">Más de 100,000 en todo el mundo</span>
+      </div>
+
+      <div class="hero-indicadores">
+        <span class="punto activo-punto"></span>
+        <span class="punto"></span>
+        <span class="punto"></span>
+        <span class="punto"></span>
+        <span class="punto"></span>
+        <span class="punto"></span>
+      </div>
+    </div>
+
+    <!-- Modelo Sportix -->
+    <div class="hero-visual">
+      <img src="imágenes/CPinicio/Modelo/Modelosportix.png" alt="Modelo SPORTIX" class="hero-modelo-img" />
+
+      <!-- Zapatilla flotante -->
+      <div class="hero-flotante flotante-top-izq">
+        <img src="imágenes/CPinicio/Objetosflotantes/Zapatillarosa.png" alt="Zapatilla" />
+        <div>
+          <strong>Zapatilla</strong>
+          <span>34.99</span>
+        </div>
+      </div>
+
+      <!-- Reloj Flotante-->
+      <div class="hero-flotante flotante-mid-izq">
+        <img src="imágenes/CPinicio/Objetosflotantes/Reloj.png" alt="Reloj" />
+        <div>
+          <strong>Reloj</strong>
+          <span>15.99</span>
+        </div>
+      </div>
+
+      <!-- Audifonos Flotantes-->
+
+      <div class="hero-flotante flotante-top-der">
+        <img src="imágenes/CPinicio/Objetosflotantes/Audifono.png" alt="Audífono" />
+        <div>
+          <strong>Audífono</strong>
+          <span>20.99</span>
+        </div>
+      </div>
+
+      <!-- Termo Flotante-->
+
+      <div class="hero-flotante flotante-bot-der">
+        <img src="imágenes/CPinicio/Objetosflotantes/Termo.png" alt="Termo" />
+        <div>
+          <strong>Termo</strong>
+          <span>17.99</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. BARRA DE BENEFICIOS -->
+  <div id="beneficios">
+    <div class="beneficio-item">
+      <span class="beneficio-icono">&#128666;</span>
+      <span>Entregas inmediatas</span>
+    </div>
+    <div class="beneficio-item">
+      <span class="beneficio-icono">&#128274;</span>
+      <span>Envíos seguros</span>
+    </div>
+    <div class="beneficio-item">
+      <span class="beneficio-icono">&#8634;</span>
+      <span>Máximo de 30 días</span>
+    </div>
+    <div class="beneficio-item">
+      <span class="beneficio-icono">&#127911;</span>
+      <span>Atención al cliente 24 horas</span>
+    </div>
+  </div>
+
+  <!-- 4. CONTENIDO PRINCIPAL -->
+  <div class="contenedor-inicio">
+
+    <!-- TARJETAS DE DISCIPLINAS "SPORT" -->
+
+    <!-- Sport tarjeta 1-->
+    <div class="grid-disciplinas-img">
+      <a href="tienda.html#equipos" class="card-disciplina">
+        <img src="imágenes/CPinicio/Sport/sport1.png" alt="Tenis y Raqueta" />
+        <span class="etiqueta-sport">SPORT</span>
+      </a>
+
+      <!-- Sport tarjeta 2-->
+      <a href="tienda.html#ropa" class="card-disciplina">
+        <img src="imágenes/CPinicio/Sport/sport2.png" alt="Entrenamiento" />
+        <span class="etiqueta-sport">SPORT</span>
+      </a>
+
+      <!-- Sport tarjeta 3-->
+      <a href="tienda.html#equipos" class="card-disciplina">
+        <img src="imágenes/CPinicio/Sport/sport3.png" alt="Fútbol" />
+        <span class="etiqueta-sport">SPORT</span>
+      </a>
+
+      <!-- Sport tarjeta 4-->
+      <a href="tienda.html#ropa" class="card-disciplina">
+        <img src="imágenes/CPinicio/Sport/sport4.png" alt="Fitness" />
+        <span class="etiqueta-sport">SPORT</span>
+      </a>
+
+      <!-- Sport tarjeta 5-->
+      <a href="tienda.html#accesorio" class="card-disciplina">
+        <img src="imágenes/CPinicio/Sport/sport5.png" alt="Hidratación" />
+        <span class="etiqueta-sport">SPORT</span>
+      </a>
+
+      <!-- Sport tarjeta 6-->
+      <a href="tienda.html#accesorio" class="card-disciplina">
+        <img src="imágenes/CPinicio/Sport/sport6.png" alt="Relojes Deportivos" />
+        <span class="etiqueta-sport">SPORT</span>
+      </a>
+    </div>
+
+    <!-- FILA DE 6 PRODUCTOS DESTACADOS -->
+    <div class="grid-6-columnas">
+
+      <div class="tarjeta-prod">
+        <div class="tarjeta-top">
+          <span class="etiqueta-new">New</span>
+          <span class="corazon">&#9825;</span>
+        </div>
+
+        <!-- Producto 1-->
+        <div class="tarjeta-imagen">
+          <img src="imágenes/CPinicio/Productosdestacados/Chaquetanike.png" alt="Sudadera Gris Deportiva" />
+        </div>
+        <div class="tarjeta-pie">
+          <div class="tarjeta-rating">
+            <span class="estrellas">&#9733;&#9733;&#9733;&#9733;</span><span class="estrellas-vacias">&#9733;</span>
+            <span class="votos">(100)</span>
+          </div>
+          <a href="carrito.html" class="btn-carrito-circulo" title="Agregar al carrito">&#128722;</a>
+        </div>
+      </div>
+      <div class="tarjeta-prod">
+        <div class="tarjeta-top">
+          <span class="etiqueta-descuento">-10%</span>
+          <span class="corazon">&#9825;</span>
+        </div>
+
+        <!-- Producto 2-->
+        <div class="tarjeta-imagen">
+          <img src="imágenes/CPinicio/Productosdestacados/Audifonos.png" alt="Audífonos Diadema Negros" />
+        </div>
+        <div class="tarjeta-pie">
+          <div class="tarjeta-rating">
+            <span class="estrellas">&#9733;&#9733;&#9733;</span><span class="estrellas-vacias">&#9733;&#9733;</span>
+            <span class="votos">(100)</span>
+          </div>
+          <a href="carrito.html" class="btn-carrito-circulo" title="Agregar al carrito">&#128722;</a>
+        </div>
+      </div>
+      <div class="tarjeta-prod">
+        <div class="tarjeta-top">
+          <span class="etiqueta-new">New</span>
+          <span class="corazon">&#9825;</span>
+        </div>
+
+        <!-- Producto 3-->
+        <div class="tarjeta-imagen">
+          <img src="imágenes/CPinicio/Productosdestacados/Reloj.png" alt="Reloj Inteligente Sport" />
+        </div>
+        <div class="tarjeta-pie">
+          <div class="tarjeta-rating">
+            <span class="estrellas">&#9733;&#9733;&#9733;&#9733;</span><span class="estrellas-vacias">&#9733;</span>
+            <span class="votos">(100)</span>
+          </div>
+          <a href="carrito.html" class="btn-carrito-circulo" title="Agregar al carrito">&#128722;</a>
+        </div>
+      </div>
+      <div class="tarjeta-prod">
+        <div class="tarjeta-top">
+          <span class="etiqueta-descuento">-35%</span>
+          <span class="corazon">&#9825;</span>
+        </div>
+
+        <!-- Producto 4-->
+        <div class="tarjeta-imagen">
+          <img src="imágenes/CPinicio/Productosdestacados/Termo.png" alt="Termo Térmico Crema" />
+        </div>
+        <div class="tarjeta-pie">
+          <div class="tarjeta-rating">
+            <span class="estrellas">&#9733;&#9733;&#9733;</span><span class="estrellas-vacias">&#9733;&#9733;</span>
+            <span class="votos">(100)</span>
+          </div>
+          <a href="carrito.html" class="btn-carrito-circulo" title="Agregar al carrito">&#128722;</a>
+        </div>
+      </div>
+      <div class="tarjeta-prod">
+        <div class="tarjeta-top">
+          <span class="etiqueta-new">New</span>
+          <span class="corazon">&#9825;</span>
+        </div>
+
+        <!-- Producto 5-->
+        <div class="tarjeta-imagen">
+          <img src="imágenes/CPinicio/Productosdestacados/Zapatilla.png" alt="Zapatillas Running Lima" />
+        </div>
+        <div class="tarjeta-pie">
+          <div class="tarjeta-rating">
+            <span class="estrellas">&#9733;&#9733;&#9733;&#9733;</span><span class="estrellas-vacias">&#9733;</span>
+            <span class="votos">(100)</span>
+          </div>
+          <a href="carrito.html" class="btn-carrito-circulo" title="Agregar al carrito">&#128722;</a>
+        </div>
+      </div>
+      <div class="tarjeta-prod">
+        <div class="tarjeta-top">
+          <span class="etiqueta-descuento">-20%</span>
+          <span class="corazon">&#9825;</span>
+        </div>
+
+        <!-- Producto 6-->
+        <div class="tarjeta-imagen">
+          <img src="imágenes/CPinicio/Productosdestacados/Busos.png" alt="Pack Busos deportivos" />
+        </div>
+        <div class="tarjeta-pie">
+          <div class="tarjeta-rating">
+            <span class="estrellas">&#9733;&#9733;&#9733;</span><span class="estrellas-vacias">&#9733;&#9733;</span>
+            <span class="votos">(100)</span>
+          </div>
+          <a href="carrito.html" class="btn-carrito-circulo" title="Agregar al carrito">&#128722;</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FILA DE 3 TARJETAS HORIZONTALES CON PRECIO -->
+    <div class="grid-3-horizontales">
+
+      <!-- 1 Chaqueta adidas-->
+      <div class="tarjeta-horizontal">
+        <span class="badge-naranja">New</span>
+        <img src="imágenes/CPinicio/Productosdestacados/Adidasclasica.png" alt="Adidas clásica" />
+        <div class="horizontal-info">
+          <h3>Adidas cl&aacute;sica</h3>
+          <p class="horizontal-precio">100.00</p>
+          <div class="horizontal-rating">
+            <span class="estrellas">&#9733;&#9733;&#9733;&#9733;</span><span class="estrellas-vacias">&#9733;</span>
+          </div>
+          <div class="horizontal-acciones">
+            <a href="carrito.html" class="btn-comprar-negro">Comprar</a>
+            <a href="carrito.html" class="btn-icono-limpio" title="Agregar al carrito">&#128722;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 Short Nike-->
+      <div class="tarjeta-horizontal">
+        <span class="badge-naranja">New</span>
+        <img src="imágenes/CPinicio/Productosdestacados/Pantalonetanike.png" alt="Pantaloneta nike" />
+        <div class="horizontal-info">
+          <h3>Pantaloneta nike</h3>
+          <p class="horizontal-precio">45.00</p>
+          <div class="horizontal-rating">
+            <span class="estrellas">&#9733;&#9733;&#9733;&#9733;</span><span class="estrellas-vacias">&#9733;</span>
+          </div>
+          <div class="horizontal-acciones">
+            <a href="carrito.html" class="btn-comprar-negro">Comprar</a>
+            <a href="carrito.html" class="btn-icono-limpio" title="Agregar al carrito">&#128722;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Mancuernas de agua-->
+      <div class="tarjeta-horizontal">
+        <span class="badge-naranja">New</span>
+        <img src="imágenes/CPinicio/Productosdestacados/Mancuernasdepicina.png" alt="Mancuernas para piscina" />
+        <div class="horizontal-info">
+          <h3>Mancuernas para piscina</h3>
+          <p class="horizontal-precio">150.00</p>
+          <div class="horizontal-rating">
+            <span class="estrellas">&#9733;&#9733;&#9733;&#9733;</span><span class="estrellas-vacias">&#9733;</span>
+          </div>
+          <div class="horizontal-acciones">
+            <a href="carrito.html" class="btn-comprar-negro">Comprar</a>
+            <a href="carrito.html" class="btn-icono-limpio" title="Agregar al carrito">&#128722;</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BANNERS PROMOCIONALES INFERIORES -->
+    <div class="banners-inferiores">
+
+      <!-- Zapatilla promocional-->
+      <div class="banner-promo banner-oscuro-verde">
+        <div class="banner-promo-texto">
+          <span class="badge-promo-oscuro">Hasta un</span>
+          <p class="promo-sub">70% en todos los productos de la marca</p>
+          <div class="contador-promo">05 : 15 : 45 : 23</div>
+          <a href="tienda.html" class="btn-explorar-blanco">Explorar colecci&oacute;n</a>
+        </div>
+        <img src="imágenes/CPinicio/Promociones/zapatillagreen.png" alt="Zapatilla Promoción" class="banner-promo-img" />
+      </div>
+
+      <!-- Modelo Promocional -->
+      <div class="banner-promo banner-verano-2027">
+        <div class="banner-promo-texto">
+          <span class="texto-coleccion-verano">Colecci&oacute;n de verano</span>
+          <h2>Verano 2027</h2>
+          <p class="promo-sub-claro">Todo en un solo lugar</p>
+          <a href="lonuevo.html" class="btn-explorar-blanco">Explorar colecci&oacute;n</a>
+        </div>
+        <img src="imágenes/CPinicio/Promociones/Modelopromo.png" alt="Colección Verano 2027" class="banner-promo-img" />
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- 5. BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/50761644560?text=Hola%20SPORTIX,%20quiero%20conocer%20las%20ofertas%20de%20la%20p%C3%A1gina%20de%20inicio"
+     class="btn-whatsapp" target="_blank" title="Consultar por WhatsApp">
+    WhatsApp
+  </a>
+
+  <!-- 6. PIE DE PÁGINA -->
+  <div id="footer">
+    <p>&copy; 2026 SPORTIX - Athletic Performance &amp; Gear | Todos los derechos reservados</p>
+  </div>
+
+</body>
+</html>
